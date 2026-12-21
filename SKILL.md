@@ -1,0 +1,39 @@
+---
+name: leadova
+description: Full-stack TypeScript Express 5, PostgreSQL/Knex, Redis, and SvelteKit multi-country, multi-vertical lead intake, consent-aware routing, and batch import platform calibrated on continuous 0-100% analog confidence around 70% Default Usable Confidence.
+---
+
+# leadova
+
+Use this skill when developing, operating, or integrating with the `leadova` npm workspace monorepo (`backend/` Express 5 + Knex + PostgreSQL + Redis and `frontend/` SvelteKit).
+
+## Quickstart (CLI & HTTP)
+
+```bash
+cp .env.example .env
+make dev
+make migrate
+curl -s http://localhost/health
+```
+
+TypeScript workspace build & verification:
+
+```bash
+npm run build
+npm run lint
+make test
+```
+
+## Continuous 0-100% Analog Confidence Calibration (70% Default Usable Confidence)
+
+- Score imported record completeness, consent verification provenance, and country/vertical territory fit on a continuous `0-100%` (`0-100`) Analog Confidence scale.
+- Use **`70%` (`70/100`)** as **Default Usable Confidence** (`default_usable_confidence_0_100 = 70`) for direct partner routing while retaining sub-`70%` or duplicate/contested records in the analog intake queue with their exact `0-100` score and enrichment gaps.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog contention engine, SCD2 snapshot deltas, and STDIO/HTTP MCP server.
+- [first-touch-attribution-kit](https://github.com/Amarel-Taylor-Scott/first-touch-attribution-kit): Zero-dependency, zero-PII first-touch UTM/referral cohort scorecard companion.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for `0-100` analog confidence and contention exploration.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Reference architecture fusing multi-vertical entity silos with CodeGraph and DocGraph.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
