@@ -1,0 +1,9 @@
+{"from": "github:Amarel-Taylor-Scott/leadova", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/leadova/README.md#architecture", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/README.md#quickstart", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/SKILL.md", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/backend", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/backend/tsconfig.json", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/frontend", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/leadova/frontend/tsconfig.json", "to": "github:Amarel-Taylor-Scott/leadova", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
